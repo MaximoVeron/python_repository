@@ -1,0 +1,116 @@
+// ==========================================
+// MÓDULO DE AUTENTICACIÓN Y ORGANIGRAMA
+// ==========================================
+
+Table roles {
+  id int [pk, increment]
+  nombre varchar [note: 'Ej: ADMIN_SISTEMA, ALTA_DIRECCION, OPERATIVO_FISCAL']
+  descripcion text
+}
+
+Table areas {
+  id int [pk, increment]
+  nombre varchar [note: 'Ej: VOCALIA_A, SISTEMAS, FISCALIA_GENERAL']
+  descripcion text
+}
+
+Table usuarios {
+  id int [pk, increment]
+  nombre varchar
+  email varchar [unique]
+  password_hash varchar
+  rol_id int [ref: > roles.id]
+  area_id int [ref: > areas.id]
+  creado_en timestamp [default: `now()`]
+}
+
+// ==========================================
+// MÓDULO DE ANOMALÍAS (El puente con el ML)
+// ==========================================
+
+Enum nivel_riesgo {
+  BAJO
+  MEDIO
+  ALTO
+  CRITICO
+}
+
+Enum estado_anomalia {
+  PENDIENTE
+  EN_INVESTIGACION
+  DESCARTADA
+}
+
+Table anomalias {
+  id int [pk, increment]
+  transaccion_lake_id varchar [note: 'El ID de la transacción original en el Data Lake/BD cruda']
+  riesgo nivel_riesgo
+  motivo_ml text [note: 'Ej: Desviación de presupuesto del 40%']
+  monto decimal [note: 'Caché del monto para no ir al Data Lake a consultar']
+  fecha_deteccion timestamp [default: `now()`]
+  estado estado_anomalia [default: 'PENDIENTE']
+}
+
+// ==========================================
+// MÓDULO DE INVESTIGACIÓN DE CASOS
+// ==========================================
+
+Enum estado_caso {
+  ABIERTO
+  EN_REVISION
+  CERRADO_FRAUDE
+  CERRADO_FALSO_POSITIVO
+}
+
+Table casos {
+  id int [pk, increment]
+  titulo varchar
+  descripcion text
+  estado estado_caso [default: 'ABIERTO']
+  asignado_a int [ref: > usuarios.id, note: 'El OPERATIVO_FISCAL a cargo']
+  creado_en timestamp [default: `now()`]
+  actualizado_en timestamp
+}
+
+// Tabla intermedia: Un caso puede tener varias anomalías, y una anomalía podría pertenecer a varios casos
+Table caso_anomalia {
+  caso_id int [ref: > casos.id]
+  anomalia_id int [ref: > anomalias.id]
+  
+  indexes {
+    (caso_id, anomalia_id) [pk]
+  }
+}
+
+Table evidencias {
+  id int [pk, increment]
+  caso_id int [ref: > casos.id]
+  usuario_id int [ref: > usuarios.id]
+  comentario text
+  url_adjunto varchar [note: 'Link al PDF/Documento en un bucket S3 o similar']
+  creado_en timestamp [default: `now()`]
+}
+
+// ==========================================
+// MÓDULO DEL CHATBOT CONVERSACIONAL
+// ==========================================
+
+Table chat_sesiones {
+  id int [pk, increment]
+  usuario_id int [ref: > usuarios.id]
+  titulo varchar [note: 'Generado automáticamente, ej: Resumen de marzo']
+  fecha_inicio timestamp [default: `now()`]
+}
+
+Enum tipo_remitente {
+  USUARIO
+  BOT
+}
+
+Table chat_mensajes {
+  id int [pk, increment]
+  sesion_id int [ref: > chat_sesiones.id]
+  remitente tipo_remitente
+  contenido text
+  enviado_en timestamp [default: `now()`]
+}

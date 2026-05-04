@@ -1,0 +1,5555 @@
+[
+    {
+        "timestamp": "2026-04-22 15:54:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.139",
+            "accion": "login_success",
+            "latencia_ms": 128.29
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:53:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.77",
+            "accion": "login_success",
+            "latencia_ms": 122.81
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:52:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.127",
+            "accion": "connection_timeout",
+            "latencia_ms": 154.37
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:51:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.46",
+            "accion": "login_success",
+            "latencia_ms": 177.33
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:50:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.45",
+            "accion": "connection_timeout",
+            "latencia_ms": 156.16
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:49:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.1",
+            "accion": "file_upload",
+            "latencia_ms": 185.47
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:48:04",
+        "nivel": "ERROR",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.168",
+            "accion": "query_exec",
+            "latencia_ms": 51.54,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:47:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.76",
+            "accion": "query_exec",
+            "latencia_ms": 139.09
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:46:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.72",
+            "accion": "query_exec",
+            "latencia_ms": 98.83
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:45:04",
+        "nivel": "ERROR",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.200",
+            "accion": "query_exec",
+            "latencia_ms": 165.09,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:44:04",
+        "nivel": "ERROR",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.245",
+            "accion": "query_exec",
+            "latencia_ms": 164.35,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:43:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.12",
+            "accion": "query_exec",
+            "latencia_ms": 144.22
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:42:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.189",
+            "accion": "query_exec",
+            "latencia_ms": 175.51
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:41:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.240",
+            "accion": "file_upload",
+            "latencia_ms": 199.89
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:40:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.161",
+            "accion": "login_success",
+            "latencia_ms": 146.97
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:39:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.45",
+            "accion": "model_inference",
+            "latencia_ms": 97.42
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:38:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.90",
+            "accion": "connection_timeout",
+            "latencia_ms": 70.94
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:37:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.103",
+            "accion": "model_inference",
+            "latencia_ms": 151.81
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:36:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.220",
+            "accion": "model_inference",
+            "latencia_ms": 162.09
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:35:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.250",
+            "accion": "login_success",
+            "latencia_ms": 101.52
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:34:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.197",
+            "accion": "login_success",
+            "latencia_ms": 186.29
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:33:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.8",
+            "accion": "login_success",
+            "latencia_ms": 127.05
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:32:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.153",
+            "accion": "query_exec",
+            "latencia_ms": 67.18
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:31:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.91",
+            "accion": "file_upload",
+            "latencia_ms": 212.82
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:30:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.174",
+            "accion": "query_exec",
+            "latencia_ms": 207.2
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:29:04",
+        "nivel": "WARNING",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.87",
+            "accion": "file_upload",
+            "latencia_ms": 49.22
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:28:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.158",
+            "accion": "file_upload",
+            "latencia_ms": 121.87
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:27:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.237",
+            "accion": "model_inference",
+            "latencia_ms": 119.92
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:26:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.175",
+            "accion": "model_inference",
+            "latencia_ms": 231.97
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:25:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.215",
+            "accion": "file_upload",
+            "latencia_ms": 145.04
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:24:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.177",
+            "accion": "file_upload",
+            "latencia_ms": 75.21
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:23:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.175",
+            "accion": "query_exec",
+            "latencia_ms": 194.11
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:22:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.84",
+            "accion": "query_exec",
+            "latencia_ms": 88.46
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:21:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.82",
+            "accion": "model_inference",
+            "latencia_ms": 136.98
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:20:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.146",
+            "accion": "login_success",
+            "latencia_ms": 111.51
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:19:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.194",
+            "accion": "file_upload",
+            "latencia_ms": 121.98
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:18:04",
+        "nivel": "WARNING",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.68",
+            "accion": "query_exec",
+            "latencia_ms": 196.86
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:17:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.222",
+            "accion": "model_inference",
+            "latencia_ms": 226.07
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:16:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.161",
+            "accion": "query_exec",
+            "latencia_ms": 86.28
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:15:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.127",
+            "accion": "file_upload",
+            "latencia_ms": 181.3,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:14:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.229",
+            "accion": "file_upload",
+            "latencia_ms": 113.36
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:13:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.147",
+            "accion": "connection_timeout",
+            "latencia_ms": 114.92
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:12:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.239",
+            "accion": "login_success",
+            "latencia_ms": 174.53
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:11:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.156",
+            "accion": "connection_timeout",
+            "latencia_ms": 98.6,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:10:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.225",
+            "accion": "model_inference",
+            "latencia_ms": 173.53,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:09:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.243",
+            "accion": "query_exec",
+            "latencia_ms": 186.51
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:08:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.143",
+            "accion": "model_inference",
+            "latencia_ms": 128.37
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:07:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.41",
+            "accion": "file_upload",
+            "latencia_ms": 216.35
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:06:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.167",
+            "accion": "connection_timeout",
+            "latencia_ms": 86.36
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:05:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.2",
+            "accion": "connection_timeout",
+            "latencia_ms": 217.27
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:04:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.191",
+            "accion": "connection_timeout",
+            "latencia_ms": 52.8
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:03:04",
+        "nivel": "ERROR",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.29",
+            "accion": "model_inference",
+            "latencia_ms": 284.99,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:02:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.202",
+            "accion": "file_upload",
+            "latencia_ms": 129.69
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:01:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.194",
+            "accion": "query_exec",
+            "latencia_ms": 91.88
+        }
+    },
+    {
+        "timestamp": "2026-04-22 15:00:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.51",
+            "accion": "query_exec",
+            "latencia_ms": 138.37
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:59:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.75",
+            "accion": "model_inference",
+            "latencia_ms": 97.68
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:58:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.205",
+            "accion": "connection_timeout",
+            "latencia_ms": 169.35
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:57:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.10",
+            "accion": "login_success",
+            "latencia_ms": 218.38
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:56:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.142",
+            "accion": "model_inference",
+            "latencia_ms": 100.33
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:55:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.210",
+            "accion": "model_inference",
+            "latencia_ms": 178.97
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:54:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.51",
+            "accion": "file_upload",
+            "latencia_ms": 73.36
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:53:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.118",
+            "accion": "query_exec",
+            "latencia_ms": 201.65
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:52:04",
+        "nivel": "ERROR",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.201",
+            "accion": "model_inference",
+            "latencia_ms": 170.81,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:51:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.39",
+            "accion": "model_inference",
+            "latencia_ms": 203.81
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:50:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.28",
+            "accion": "connection_timeout",
+            "latencia_ms": 143.88
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:49:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.3",
+            "accion": "connection_timeout",
+            "latencia_ms": 128.24
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:48:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.84",
+            "accion": "login_success",
+            "latencia_ms": 190.81
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:47:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.198",
+            "accion": "file_upload",
+            "latencia_ms": 84.6,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:46:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.117",
+            "accion": "login_success",
+            "latencia_ms": 62.86
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:45:04",
+        "nivel": "ERROR",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.2",
+            "accion": "connection_timeout",
+            "latencia_ms": 149.75,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:44:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.166",
+            "accion": "query_exec",
+            "latencia_ms": 130.52
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:43:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.131",
+            "accion": "connection_timeout",
+            "latencia_ms": 177.69
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:42:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.144",
+            "accion": "file_upload",
+            "latencia_ms": 204.58
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:41:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.94",
+            "accion": "connection_timeout",
+            "latencia_ms": 176.65,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:40:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.81",
+            "accion": "file_upload",
+            "latencia_ms": 200.6
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:39:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.169",
+            "accion": "file_upload",
+            "latencia_ms": 166.05
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:38:04",
+        "nivel": "ERROR",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.254",
+            "accion": "file_upload",
+            "latencia_ms": 174.73,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:37:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.235",
+            "accion": "file_upload",
+            "latencia_ms": 144.17
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:36:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.65",
+            "accion": "file_upload",
+            "latencia_ms": 173.25
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:35:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.55",
+            "accion": "query_exec",
+            "latencia_ms": 158.33
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:34:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.45",
+            "accion": "login_success",
+            "latencia_ms": 166.26
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:33:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.207",
+            "accion": "model_inference",
+            "latencia_ms": 141.66
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:32:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.218",
+            "accion": "login_success",
+            "latencia_ms": 190.45
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:31:04",
+        "nivel": "ERROR",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.101",
+            "accion": "file_upload",
+            "latencia_ms": 114.48,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:30:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.62",
+            "accion": "query_exec",
+            "latencia_ms": 149.08
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:29:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.49",
+            "accion": "connection_timeout",
+            "latencia_ms": 215.59
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:28:04",
+        "nivel": "ERROR",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.127",
+            "accion": "query_exec",
+            "latencia_ms": 102.56,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:27:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.153",
+            "accion": "file_upload",
+            "latencia_ms": 41.91
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:26:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.23",
+            "accion": "query_exec",
+            "latencia_ms": 168.32
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:25:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.152",
+            "accion": "query_exec",
+            "latencia_ms": 137.15
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:24:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.249",
+            "accion": "file_upload",
+            "latencia_ms": 200.54
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:23:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.38",
+            "accion": "query_exec",
+            "latencia_ms": 143.47
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:22:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.28",
+            "accion": "model_inference",
+            "latencia_ms": 119.78
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:21:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.21",
+            "accion": "model_inference",
+            "latencia_ms": 146.21
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:20:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.182",
+            "accion": "query_exec",
+            "latencia_ms": 204.65
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:19:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.107",
+            "accion": "connection_timeout",
+            "latencia_ms": 178.77
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:18:04",
+        "nivel": "ERROR",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.146",
+            "accion": "file_upload",
+            "latencia_ms": 28.3,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:17:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.173",
+            "accion": "model_inference",
+            "latencia_ms": 159.29,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:16:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.73",
+            "accion": "connection_timeout",
+            "latencia_ms": 161.79
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:15:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.181",
+            "accion": "query_exec",
+            "latencia_ms": 149.09
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:14:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.230",
+            "accion": "connection_timeout",
+            "latencia_ms": 119.46
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:13:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.122",
+            "accion": "login_success",
+            "latencia_ms": 209.73
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:12:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.30",
+            "accion": "model_inference",
+            "latencia_ms": 212.2
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:11:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.188",
+            "accion": "query_exec",
+            "latencia_ms": 39.84
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:10:04",
+        "nivel": "ERROR",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.108",
+            "accion": "file_upload",
+            "latencia_ms": 110.1,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:09:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.32",
+            "accion": "query_exec",
+            "latencia_ms": 142.76
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:08:04",
+        "nivel": "ERROR",
+        "servicio": "IA_Agent",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.195",
+            "accion": "file_upload",
+            "latencia_ms": 197.43,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:07:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.156",
+            "accion": "query_exec",
+            "latencia_ms": 151.74
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:06:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.172",
+            "accion": "connection_timeout",
+            "latencia_ms": 115.82
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:05:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.79",
+            "accion": "connection_timeout",
+            "latencia_ms": 185.48
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:04:04",
+        "nivel": "ERROR",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.41",
+            "accion": "connection_timeout",
+            "latencia_ms": 139.43,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:03:04",
+        "nivel": "WARNING",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.23",
+            "accion": "login_success",
+            "latencia_ms": 144.13
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:02:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.104",
+            "accion": "file_upload",
+            "latencia_ms": 148.64
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:01:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.75",
+            "accion": "connection_timeout",
+            "latencia_ms": 178.72
+        }
+    },
+    {
+        "timestamp": "2026-04-22 14:00:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.48",
+            "accion": "login_success",
+            "latencia_ms": 134.57
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:59:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.160",
+            "accion": "file_upload",
+            "latencia_ms": 184.35
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:58:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.250",
+            "accion": "query_exec",
+            "latencia_ms": 146.35,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:57:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.57",
+            "accion": "login_success",
+            "latencia_ms": 96.65
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:56:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.118",
+            "accion": "model_inference",
+            "latencia_ms": 148.16
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:55:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.100",
+            "accion": "login_success",
+            "latencia_ms": 99.24
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:54:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.124",
+            "accion": "login_success",
+            "latencia_ms": 152.05,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:53:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.152",
+            "accion": "file_upload",
+            "latencia_ms": 191.47
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:52:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.167",
+            "accion": "query_exec",
+            "latencia_ms": 96.32
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:51:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.34",
+            "accion": "model_inference",
+            "latencia_ms": 168.21
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:50:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.184",
+            "accion": "connection_timeout",
+            "latencia_ms": 108.55
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:49:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.156",
+            "accion": "connection_timeout",
+            "latencia_ms": 160.09
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:48:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.165",
+            "accion": "login_success",
+            "latencia_ms": 193.01
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:47:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.7",
+            "accion": "file_upload",
+            "latencia_ms": 43.52
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:46:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.196",
+            "accion": "file_upload",
+            "latencia_ms": 94.28
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:45:04",
+        "nivel": "ERROR",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.165",
+            "accion": "connection_timeout",
+            "latencia_ms": 131.55,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:44:04",
+        "nivel": "ERROR",
+        "servicio": "IA_Agent",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.193",
+            "accion": "model_inference",
+            "latencia_ms": 165.75,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:43:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.148",
+            "accion": "query_exec",
+            "latencia_ms": 141.68
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:42:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.19",
+            "accion": "model_inference",
+            "latencia_ms": 147.71
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:41:04",
+        "nivel": "ERROR",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.157",
+            "accion": "query_exec",
+            "latencia_ms": 252.15,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:40:04",
+        "nivel": "WARNING",
+        "servicio": "IA_Agent",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.188",
+            "accion": "connection_timeout",
+            "latencia_ms": 89.38
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:39:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.146",
+            "accion": "query_exec",
+            "latencia_ms": 206.77
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:38:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.220",
+            "accion": "file_upload",
+            "latencia_ms": 132.5
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:37:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.163",
+            "accion": "login_success",
+            "latencia_ms": 177.47
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:36:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.171",
+            "accion": "login_success",
+            "latencia_ms": 256.45,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:35:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.223",
+            "accion": "connection_timeout",
+            "latencia_ms": 184.43
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:34:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.219",
+            "accion": "file_upload",
+            "latencia_ms": 168.62
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:33:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.126",
+            "accion": "model_inference",
+            "latencia_ms": 229.96
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:32:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.139",
+            "accion": "file_upload",
+            "latencia_ms": 206.24
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:31:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.49",
+            "accion": "login_success",
+            "latencia_ms": 110.03
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:30:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.113",
+            "accion": "login_success",
+            "latencia_ms": 164.73
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:29:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.38",
+            "accion": "file_upload",
+            "latencia_ms": 64.13
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:28:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.64",
+            "accion": "file_upload",
+            "latencia_ms": 122.99
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:27:04",
+        "nivel": "WARNING",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.69",
+            "accion": "login_success",
+            "latencia_ms": 165.7
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:26:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.136",
+            "accion": "model_inference",
+            "latencia_ms": 119.89
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:25:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.162",
+            "accion": "connection_timeout",
+            "latencia_ms": 163.67
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:24:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.176",
+            "accion": "connection_timeout",
+            "latencia_ms": 149.33
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:23:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.116",
+            "accion": "file_upload",
+            "latencia_ms": 176.82
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:22:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.184",
+            "accion": "connection_timeout",
+            "latencia_ms": 128.79
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:21:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.204",
+            "accion": "login_success",
+            "latencia_ms": 102.99
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:20:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.230",
+            "accion": "login_success",
+            "latencia_ms": 223.91
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:19:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.65",
+            "accion": "file_upload",
+            "latencia_ms": 125.22
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:18:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.31",
+            "accion": "file_upload",
+            "latencia_ms": 183.0
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:17:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.132",
+            "accion": "file_upload",
+            "latencia_ms": 221.76
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:16:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.113",
+            "accion": "model_inference",
+            "latencia_ms": 158.13
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:15:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.109",
+            "accion": "connection_timeout",
+            "latencia_ms": 107.18
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:14:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.178",
+            "accion": "file_upload",
+            "latencia_ms": 141.07
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:13:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.69",
+            "accion": "query_exec",
+            "latencia_ms": 200.88
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:12:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.158",
+            "accion": "query_exec",
+            "latencia_ms": 160.31
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:11:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.120",
+            "accion": "login_success",
+            "latencia_ms": 89.74
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:10:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.88",
+            "accion": "connection_timeout",
+            "latencia_ms": 179.83
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:09:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.187",
+            "accion": "file_upload",
+            "latencia_ms": 188.48
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:08:04",
+        "nivel": "ERROR",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.67",
+            "accion": "query_exec",
+            "latencia_ms": 132.23,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:07:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.45",
+            "accion": "connection_timeout",
+            "latencia_ms": 180.51
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:06:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.4",
+            "accion": "login_success",
+            "latencia_ms": 162.25
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:05:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.154",
+            "accion": "model_inference",
+            "latencia_ms": 140.13
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:04:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.155",
+            "accion": "connection_timeout",
+            "latencia_ms": 85.32
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:03:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.174",
+            "accion": "connection_timeout",
+            "latencia_ms": 203.9
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:02:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.246",
+            "accion": "model_inference",
+            "latencia_ms": 187.96
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:01:04",
+        "nivel": "ERROR",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.107",
+            "accion": "connection_timeout",
+            "latencia_ms": 179.19,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 13:00:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.234",
+            "accion": "login_success",
+            "latencia_ms": 227.23
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:59:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.51",
+            "accion": "login_success",
+            "latencia_ms": 197.26,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:58:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.6",
+            "accion": "model_inference",
+            "latencia_ms": 184.33
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:57:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.59",
+            "accion": "file_upload",
+            "latencia_ms": 39.34
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:56:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.125",
+            "accion": "query_exec",
+            "latencia_ms": 209.84
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:55:04",
+        "nivel": "ERROR",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.143",
+            "accion": "file_upload",
+            "latencia_ms": 154.15,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:54:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.30",
+            "accion": "connection_timeout",
+            "latencia_ms": 165.62
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:53:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.170",
+            "accion": "query_exec",
+            "latencia_ms": 165.97
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:52:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.229",
+            "accion": "model_inference",
+            "latencia_ms": 188.69
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:51:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.122",
+            "accion": "model_inference",
+            "latencia_ms": 206.11
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:50:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.125",
+            "accion": "query_exec",
+            "latencia_ms": 181.71
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:49:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.37",
+            "accion": "login_success",
+            "latencia_ms": 173.76
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:48:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.170",
+            "accion": "query_exec",
+            "latencia_ms": 161.58
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:47:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.124",
+            "accion": "connection_timeout",
+            "latencia_ms": 10.0
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:46:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.101",
+            "accion": "login_success",
+            "latencia_ms": 135.62
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:45:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.35",
+            "accion": "model_inference",
+            "latencia_ms": 102.92
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:44:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.87",
+            "accion": "query_exec",
+            "latencia_ms": 210.54
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:43:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.134",
+            "accion": "file_upload",
+            "latencia_ms": 180.95
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:42:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.196",
+            "accion": "file_upload",
+            "latencia_ms": 127.09
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:41:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.18",
+            "accion": "connection_timeout",
+            "latencia_ms": 132.11
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:40:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.252",
+            "accion": "file_upload",
+            "latencia_ms": 130.3
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:39:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.201",
+            "accion": "query_exec",
+            "latencia_ms": 129.41
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:38:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.113",
+            "accion": "query_exec",
+            "latencia_ms": 77.77
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:37:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.29",
+            "accion": "file_upload",
+            "latencia_ms": 66.94
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:36:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.77",
+            "accion": "query_exec",
+            "latencia_ms": 151.45
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:35:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.59",
+            "accion": "connection_timeout",
+            "latencia_ms": 203.77
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:34:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.175",
+            "accion": "login_success",
+            "latencia_ms": 123.12
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:33:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.126",
+            "accion": "connection_timeout",
+            "latencia_ms": 165.17
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:32:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.244",
+            "accion": "connection_timeout",
+            "latencia_ms": 186.71
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:31:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.145",
+            "accion": "query_exec",
+            "latencia_ms": 100.33
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:30:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.109",
+            "accion": "login_success",
+            "latencia_ms": 149.0
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:29:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.224",
+            "accion": "query_exec",
+            "latencia_ms": 116.67
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:28:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.240",
+            "accion": "model_inference",
+            "latencia_ms": 230.31
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:27:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.22",
+            "accion": "query_exec",
+            "latencia_ms": 228.12
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:26:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.68",
+            "accion": "query_exec",
+            "latencia_ms": 100.38
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:25:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.69",
+            "accion": "query_exec",
+            "latencia_ms": 169.29
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:24:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.165",
+            "accion": "login_success",
+            "latencia_ms": 203.38
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:23:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.233",
+            "accion": "query_exec",
+            "latencia_ms": 192.42
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:22:04",
+        "nivel": "WARNING",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.49",
+            "accion": "login_success",
+            "latencia_ms": 154.08
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:21:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.141",
+            "accion": "file_upload",
+            "latencia_ms": 215.33,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:20:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.109",
+            "accion": "model_inference",
+            "latencia_ms": 104.77
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:19:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.86",
+            "accion": "login_success",
+            "latencia_ms": 134.85
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:18:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.53",
+            "accion": "file_upload",
+            "latencia_ms": 106.12
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:17:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.123",
+            "accion": "login_success",
+            "latencia_ms": 189.12
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:16:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.87",
+            "accion": "login_success",
+            "latencia_ms": 120.87
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:15:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.179",
+            "accion": "model_inference",
+            "latencia_ms": 141.44
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:14:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.131",
+            "accion": "connection_timeout",
+            "latencia_ms": 180.88
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:13:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.42",
+            "accion": "connection_timeout",
+            "latencia_ms": 184.91
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:12:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.98",
+            "accion": "login_success",
+            "latencia_ms": 104.64
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:11:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.160",
+            "accion": "query_exec",
+            "latencia_ms": 202.83
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:10:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.109",
+            "accion": "file_upload",
+            "latencia_ms": 172.78
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:09:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.51",
+            "accion": "query_exec",
+            "latencia_ms": 95.91
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:08:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.250",
+            "accion": "query_exec",
+            "latencia_ms": 83.61
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:07:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.241",
+            "accion": "login_success",
+            "latencia_ms": 149.21
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:06:04",
+        "nivel": "WARNING",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.85",
+            "accion": "login_success",
+            "latencia_ms": 192.5
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:05:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.174",
+            "accion": "login_success",
+            "latencia_ms": 193.79
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:04:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.127",
+            "accion": "login_success",
+            "latencia_ms": 167.81
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:03:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.236",
+            "accion": "connection_timeout",
+            "latencia_ms": 152.43
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:02:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.21",
+            "accion": "login_success",
+            "latencia_ms": 175.59
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:01:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.44",
+            "accion": "connection_timeout",
+            "latencia_ms": 107.23
+        }
+    },
+    {
+        "timestamp": "2026-04-22 12:00:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.139",
+            "accion": "connection_timeout",
+            "latencia_ms": 234.35
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:59:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.103",
+            "accion": "login_success",
+            "latencia_ms": 233.7
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:58:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.68",
+            "accion": "model_inference",
+            "latencia_ms": 171.44
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:57:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.243",
+            "accion": "file_upload",
+            "latencia_ms": 159.87
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:56:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.129",
+            "accion": "query_exec",
+            "latencia_ms": 129.43
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:55:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.92",
+            "accion": "connection_timeout",
+            "latencia_ms": 176.44
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:54:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.191",
+            "accion": "file_upload",
+            "latencia_ms": 115.43
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:53:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.24",
+            "accion": "model_inference",
+            "latencia_ms": 38.82
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:52:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.125",
+            "accion": "query_exec",
+            "latencia_ms": 14.29
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:51:04",
+        "nivel": "WARNING",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.227",
+            "accion": "query_exec",
+            "latencia_ms": 110.03
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:50:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.141",
+            "accion": "connection_timeout",
+            "latencia_ms": 157.82
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:49:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.111",
+            "accion": "login_success",
+            "latencia_ms": 166.6
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:48:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.98",
+            "accion": "model_inference",
+            "latencia_ms": 125.66
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:47:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.139",
+            "accion": "connection_timeout",
+            "latencia_ms": 157.09
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:46:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.228",
+            "accion": "model_inference",
+            "latencia_ms": 136.29
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:45:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.179",
+            "accion": "login_success",
+            "latencia_ms": 100.03
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:44:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.253",
+            "accion": "login_success",
+            "latencia_ms": 147.31
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:43:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.17",
+            "accion": "connection_timeout",
+            "latencia_ms": 190.65
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:42:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.99",
+            "accion": "login_success",
+            "latencia_ms": 102.3
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:41:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.252",
+            "accion": "file_upload",
+            "latencia_ms": 102.32
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:40:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.82",
+            "accion": "query_exec",
+            "latencia_ms": 96.54
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:39:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.104",
+            "accion": "connection_timeout",
+            "latencia_ms": 53.17
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:38:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.214",
+            "accion": "model_inference",
+            "latencia_ms": 125.99
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:37:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.249",
+            "accion": "file_upload",
+            "latencia_ms": 185.7
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:36:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.152",
+            "accion": "connection_timeout",
+            "latencia_ms": 158.7
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:35:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.250",
+            "accion": "login_success",
+            "latencia_ms": 141.54,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:34:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.165",
+            "accion": "login_success",
+            "latencia_ms": 156.45
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:33:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.231",
+            "accion": "login_success",
+            "latencia_ms": 125.55
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:32:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.85",
+            "accion": "login_success",
+            "latencia_ms": 52.61
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:31:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.8",
+            "accion": "model_inference",
+            "latencia_ms": 189.19
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:30:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.28",
+            "accion": "file_upload",
+            "latencia_ms": 203.56
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:29:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.5",
+            "accion": "query_exec",
+            "latencia_ms": 113.59
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:28:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.145",
+            "accion": "model_inference",
+            "latencia_ms": 142.46
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:27:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.101",
+            "accion": "model_inference",
+            "latencia_ms": 138.15
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:26:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.164",
+            "accion": "query_exec",
+            "latencia_ms": 167.56
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:25:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.118",
+            "accion": "query_exec",
+            "latencia_ms": 234.49
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:24:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.147",
+            "accion": "login_success",
+            "latencia_ms": 207.99
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:23:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.64",
+            "accion": "model_inference",
+            "latencia_ms": 131.15
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:22:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.91",
+            "accion": "connection_timeout",
+            "latencia_ms": 177.12
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:21:04",
+        "nivel": "ERROR",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.117",
+            "accion": "query_exec",
+            "latencia_ms": 212.72,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:20:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.11",
+            "accion": "query_exec",
+            "latencia_ms": 170.42
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:19:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.54",
+            "accion": "file_upload",
+            "latencia_ms": 149.77
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:18:04",
+        "nivel": "ERROR",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.173",
+            "accion": "connection_timeout",
+            "latencia_ms": 172.3,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:17:04",
+        "nivel": "WARNING",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.140",
+            "accion": "connection_timeout",
+            "latencia_ms": 114.84
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:16:04",
+        "nivel": "WARNING",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.246",
+            "accion": "query_exec",
+            "latencia_ms": 122.14
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:15:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.149",
+            "accion": "login_success",
+            "latencia_ms": 96.8
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:14:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.246",
+            "accion": "file_upload",
+            "latencia_ms": 165.35
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:13:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.139",
+            "accion": "connection_timeout",
+            "latencia_ms": 143.43
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:12:04",
+        "nivel": "ERROR",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.231",
+            "accion": "query_exec",
+            "latencia_ms": 108.84,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:11:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.209",
+            "accion": "connection_timeout",
+            "latencia_ms": 141.79
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:10:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.184",
+            "accion": "file_upload",
+            "latencia_ms": 173.5
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:09:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.20",
+            "accion": "file_upload",
+            "latencia_ms": 245.74
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:08:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.169",
+            "accion": "model_inference",
+            "latencia_ms": 200.6
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:07:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.46",
+            "accion": "query_exec",
+            "latencia_ms": 35.79
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:06:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.250",
+            "accion": "file_upload",
+            "latencia_ms": 161.97
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:05:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.12",
+            "accion": "model_inference",
+            "latencia_ms": 221.47
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:04:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.70",
+            "accion": "model_inference",
+            "latencia_ms": 83.11
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:03:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.17",
+            "accion": "connection_timeout",
+            "latencia_ms": 177.58
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:02:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.115",
+            "accion": "connection_timeout",
+            "latencia_ms": 138.17
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:01:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.147",
+            "accion": "model_inference",
+            "latencia_ms": 207.51
+        }
+    },
+    {
+        "timestamp": "2026-04-22 11:00:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.154",
+            "accion": "connection_timeout",
+            "latencia_ms": 170.21
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:59:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.48",
+            "accion": "file_upload",
+            "latencia_ms": 105.8
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:58:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.108",
+            "accion": "login_success",
+            "latencia_ms": 139.96
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:57:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.236",
+            "accion": "file_upload",
+            "latencia_ms": 142.92
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:56:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.52",
+            "accion": "model_inference",
+            "latencia_ms": 143.84
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:55:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.96",
+            "accion": "model_inference",
+            "latencia_ms": 205.96
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:54:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.70",
+            "accion": "file_upload",
+            "latencia_ms": 107.87
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:53:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.183",
+            "accion": "connection_timeout",
+            "latencia_ms": 200.15
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:52:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.250",
+            "accion": "connection_timeout",
+            "latencia_ms": 134.89
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:51:04",
+        "nivel": "ERROR",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.228",
+            "accion": "model_inference",
+            "latencia_ms": 161.18,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:50:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.75",
+            "accion": "query_exec",
+            "latencia_ms": 153.62
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:49:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.161",
+            "accion": "connection_timeout",
+            "latencia_ms": 148.91
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:48:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.190",
+            "accion": "file_upload",
+            "latencia_ms": 149.32
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:47:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.216",
+            "accion": "connection_timeout",
+            "latencia_ms": 222.87
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:46:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.151",
+            "accion": "file_upload",
+            "latencia_ms": 192.12
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:45:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.143",
+            "accion": "model_inference",
+            "latencia_ms": 131.86
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:44:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.155",
+            "accion": "connection_timeout",
+            "latencia_ms": 229.14
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:43:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.203",
+            "accion": "file_upload",
+            "latencia_ms": 163.73
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:42:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.192",
+            "accion": "model_inference",
+            "latencia_ms": 167.88
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:41:04",
+        "nivel": "ERROR",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.249",
+            "accion": "query_exec",
+            "latencia_ms": 108.13,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:40:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.242",
+            "accion": "file_upload",
+            "latencia_ms": 125.13
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:39:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.209",
+            "accion": "query_exec",
+            "latencia_ms": 115.57,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:38:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.181",
+            "accion": "query_exec",
+            "latencia_ms": 154.3
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:37:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.206",
+            "accion": "login_success",
+            "latencia_ms": 181.94
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:36:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.219",
+            "accion": "connection_timeout",
+            "latencia_ms": 168.36,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:35:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.92",
+            "accion": "file_upload",
+            "latencia_ms": 229.4
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:34:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.179",
+            "accion": "query_exec",
+            "latencia_ms": 105.61
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:33:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.175",
+            "accion": "login_success",
+            "latencia_ms": 155.74
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:32:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.239",
+            "accion": "model_inference",
+            "latencia_ms": 85.85
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:31:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.4",
+            "accion": "file_upload",
+            "latencia_ms": 103.91
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:30:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.135",
+            "accion": "query_exec",
+            "latencia_ms": 213.23
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:29:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.109",
+            "accion": "connection_timeout",
+            "latencia_ms": 126.84
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:28:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.163",
+            "accion": "login_success",
+            "latencia_ms": 109.83
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:27:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.48",
+            "accion": "query_exec",
+            "latencia_ms": 43.5
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:26:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.73",
+            "accion": "connection_timeout",
+            "latencia_ms": 109.33
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:25:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.72",
+            "accion": "query_exec",
+            "latencia_ms": 139.74
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:24:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.116",
+            "accion": "file_upload",
+            "latencia_ms": 82.13
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:23:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.173",
+            "accion": "file_upload",
+            "latencia_ms": 136.86
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:22:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.81",
+            "accion": "file_upload",
+            "latencia_ms": 213.53
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:21:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.81",
+            "accion": "login_success",
+            "latencia_ms": 114.63
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:20:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.113",
+            "accion": "file_upload",
+            "latencia_ms": 102.83
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:19:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.225",
+            "accion": "connection_timeout",
+            "latencia_ms": 93.8
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:18:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.96",
+            "accion": "query_exec",
+            "latencia_ms": 92.91
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:17:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.72",
+            "accion": "model_inference",
+            "latencia_ms": 176.78
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:16:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.147",
+            "accion": "connection_timeout",
+            "latencia_ms": 152.43
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:15:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.63",
+            "accion": "connection_timeout",
+            "latencia_ms": 197.84
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:14:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.38",
+            "accion": "file_upload",
+            "latencia_ms": 250.99
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:13:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.67",
+            "accion": "login_success",
+            "latencia_ms": 58.48
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:12:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.187",
+            "accion": "query_exec",
+            "latencia_ms": 169.0
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:11:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.69",
+            "accion": "login_success",
+            "latencia_ms": 94.07
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:10:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.13",
+            "accion": "query_exec",
+            "latencia_ms": 189.44
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:09:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.175",
+            "accion": "query_exec",
+            "latencia_ms": 136.4
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:08:04",
+        "nivel": "ERROR",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.238",
+            "accion": "login_success",
+            "latencia_ms": 151.37,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:07:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.31",
+            "accion": "connection_timeout",
+            "latencia_ms": 85.84
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:06:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.247",
+            "accion": "query_exec",
+            "latencia_ms": 128.68
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:05:04",
+        "nivel": "ERROR",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.208",
+            "accion": "login_success",
+            "latencia_ms": 154.48,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:04:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.224",
+            "accion": "query_exec",
+            "latencia_ms": 217.8
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:03:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.22",
+            "accion": "model_inference",
+            "latencia_ms": 110.27
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:02:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.93",
+            "accion": "connection_timeout",
+            "latencia_ms": 122.47
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:01:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.214",
+            "accion": "file_upload",
+            "latencia_ms": 197.21
+        }
+    },
+    {
+        "timestamp": "2026-04-22 10:00:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.171",
+            "accion": "query_exec",
+            "latencia_ms": 107.03
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:59:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.67",
+            "accion": "model_inference",
+            "latencia_ms": 207.12
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:58:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.54",
+            "accion": "file_upload",
+            "latencia_ms": 149.55
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:57:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.138",
+            "accion": "file_upload",
+            "latencia_ms": 165.16
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:56:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.42",
+            "accion": "query_exec",
+            "latencia_ms": 168.38
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:55:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.64",
+            "accion": "login_success",
+            "latencia_ms": 119.19
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:54:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.126",
+            "accion": "query_exec",
+            "latencia_ms": 169.49
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:53:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.21",
+            "accion": "model_inference",
+            "latencia_ms": 111.38
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:52:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.208",
+            "accion": "file_upload",
+            "latencia_ms": 124.89
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:51:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.204",
+            "accion": "query_exec",
+            "latencia_ms": 177.93
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:50:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.194",
+            "accion": "login_success",
+            "latencia_ms": 164.67
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:49:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.169",
+            "accion": "query_exec",
+            "latencia_ms": 146.25
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:48:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.152",
+            "accion": "connection_timeout",
+            "latencia_ms": 87.06
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:47:04",
+        "nivel": "WARNING",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.35",
+            "accion": "login_success",
+            "latencia_ms": 99.54
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:46:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.184",
+            "accion": "model_inference",
+            "latencia_ms": 163.84
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:45:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.30",
+            "accion": "file_upload",
+            "latencia_ms": 186.61
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:44:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.57",
+            "accion": "query_exec",
+            "latencia_ms": 94.52
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:43:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.222",
+            "accion": "login_success",
+            "latencia_ms": 108.01
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:42:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.47",
+            "accion": "connection_timeout",
+            "latencia_ms": 156.71
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:41:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.163",
+            "accion": "login_success",
+            "latencia_ms": 155.64
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:40:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.19",
+            "accion": "connection_timeout",
+            "latencia_ms": 68.8
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:39:04",
+        "nivel": "WARNING",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.114",
+            "accion": "model_inference",
+            "latencia_ms": 158.08
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:38:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.8",
+            "accion": "file_upload",
+            "latencia_ms": 120.08
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:37:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.26",
+            "accion": "model_inference",
+            "latencia_ms": 232.05
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:36:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.113",
+            "accion": "query_exec",
+            "latencia_ms": 162.46
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:35:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.232",
+            "accion": "login_success",
+            "latencia_ms": 171.07
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:34:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.71",
+            "accion": "connection_timeout",
+            "latencia_ms": 172.37
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:33:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.30",
+            "accion": "connection_timeout",
+            "latencia_ms": 89.3
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:32:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.135",
+            "accion": "login_success",
+            "latencia_ms": 247.19
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:31:04",
+        "nivel": "ERROR",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.67",
+            "accion": "login_success",
+            "latencia_ms": 68.85,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:30:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.36",
+            "accion": "query_exec",
+            "latencia_ms": 189.79
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:29:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.25",
+            "accion": "model_inference",
+            "latencia_ms": 180.93
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:28:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.37",
+            "accion": "connection_timeout",
+            "latencia_ms": 126.15
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:27:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.1",
+            "accion": "query_exec",
+            "latencia_ms": 183.32,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:26:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.37",
+            "accion": "model_inference",
+            "latencia_ms": 134.12
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:25:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.141",
+            "accion": "query_exec",
+            "latencia_ms": 116.23
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:24:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.232",
+            "accion": "connection_timeout",
+            "latencia_ms": 173.48
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:23:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.136",
+            "accion": "login_success",
+            "latencia_ms": 99.67
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:22:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.133",
+            "accion": "login_success",
+            "latencia_ms": 138.79
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:21:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.188",
+            "accion": "model_inference",
+            "latencia_ms": 120.29
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:20:04",
+        "nivel": "ERROR",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.128",
+            "accion": "file_upload",
+            "latencia_ms": 133.2,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:19:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.127",
+            "accion": "model_inference",
+            "latencia_ms": 171.64
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:18:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.1",
+            "accion": "file_upload",
+            "latencia_ms": 120.28
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:17:04",
+        "nivel": "ERROR",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.164",
+            "accion": "query_exec",
+            "latencia_ms": 140.38,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:16:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.194",
+            "accion": "query_exec",
+            "latencia_ms": 124.84
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:15:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.191",
+            "accion": "connection_timeout",
+            "latencia_ms": 222.2
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:14:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.104",
+            "accion": "file_upload",
+            "latencia_ms": 167.13
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:13:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.23",
+            "accion": "connection_timeout",
+            "latencia_ms": 161.0
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:12:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.9",
+            "accion": "login_success",
+            "latencia_ms": 184.17
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:11:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.34",
+            "accion": "file_upload",
+            "latencia_ms": 120.29
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:10:04",
+        "nivel": "ERROR",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.174",
+            "accion": "model_inference",
+            "latencia_ms": 192.96,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:09:04",
+        "nivel": "ERROR",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.128",
+            "accion": "login_success",
+            "latencia_ms": 167.31,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:08:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.223",
+            "accion": "login_success",
+            "latencia_ms": 71.96
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:07:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.102",
+            "accion": "model_inference",
+            "latencia_ms": 78.6
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:06:04",
+        "nivel": "ERROR",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.75",
+            "accion": "login_success",
+            "latencia_ms": 121.39,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:05:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.72",
+            "accion": "file_upload",
+            "latencia_ms": 83.95
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:04:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.3",
+            "accion": "connection_timeout",
+            "latencia_ms": 138.09
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:03:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.142",
+            "accion": "login_success",
+            "latencia_ms": 99.31,
+            "codigo_error": 404
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:02:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.173",
+            "accion": "file_upload",
+            "latencia_ms": 145.11
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:01:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.224",
+            "accion": "query_exec",
+            "latencia_ms": 220.59
+        }
+    },
+    {
+        "timestamp": "2026-04-22 09:00:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.34",
+            "accion": "file_upload",
+            "latencia_ms": 147.53
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:59:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.45",
+            "accion": "connection_timeout",
+            "latencia_ms": 134.85
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:58:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.61",
+            "accion": "file_upload",
+            "latencia_ms": 169.41
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:57:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.83",
+            "accion": "model_inference",
+            "latencia_ms": 115.18
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:56:04",
+        "nivel": "WARNING",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.123",
+            "accion": "connection_timeout",
+            "latencia_ms": 192.17
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:55:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.102",
+            "accion": "query_exec",
+            "latencia_ms": 174.76
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:54:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.16",
+            "accion": "model_inference",
+            "latencia_ms": 151.94
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:53:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.66",
+            "accion": "file_upload",
+            "latencia_ms": 157.72
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:52:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.168",
+            "accion": "connection_timeout",
+            "latencia_ms": 252.09
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:51:04",
+        "nivel": "ERROR",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.145",
+            "accion": "query_exec",
+            "latencia_ms": 197.12,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:50:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.162",
+            "accion": "model_inference",
+            "latencia_ms": 259.98
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:49:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.234",
+            "accion": "query_exec",
+            "latencia_ms": 176.6
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:48:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.124",
+            "accion": "file_upload",
+            "latencia_ms": 76.42
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:47:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.144",
+            "accion": "query_exec",
+            "latencia_ms": 136.89
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:46:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.102",
+            "accion": "login_success",
+            "latencia_ms": 64.99
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:45:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.188",
+            "accion": "model_inference",
+            "latencia_ms": 176.42
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:44:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.66",
+            "accion": "query_exec",
+            "latencia_ms": 187.27
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:43:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.194",
+            "accion": "file_upload",
+            "latencia_ms": 105.7
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:42:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.218",
+            "accion": "file_upload",
+            "latencia_ms": 117.22
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:41:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.13",
+            "accion": "query_exec",
+            "latencia_ms": 157.44
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:40:04",
+        "nivel": "ERROR",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.184",
+            "accion": "file_upload",
+            "latencia_ms": 90.09,
+            "codigo_error": 504
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:39:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.159",
+            "accion": "connection_timeout",
+            "latencia_ms": 86.34
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:38:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.252",
+            "accion": "connection_timeout",
+            "latencia_ms": 211.93
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:37:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.34",
+            "accion": "connection_timeout",
+            "latencia_ms": 155.74
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:36:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.39",
+            "accion": "login_success",
+            "latencia_ms": 122.09
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:35:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.195",
+            "accion": "query_exec",
+            "latencia_ms": 65.39
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:34:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.136",
+            "accion": "login_success",
+            "latencia_ms": 192.62
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:33:04",
+        "nivel": "ERROR",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.215",
+            "accion": "file_upload",
+            "latencia_ms": 115.77,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:32:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.120",
+            "accion": "login_success",
+            "latencia_ms": 243.03
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:31:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.126",
+            "accion": "file_upload",
+            "latencia_ms": 192.97
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:30:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.55",
+            "accion": "file_upload",
+            "latencia_ms": 109.59
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:29:04",
+        "nivel": "ERROR",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.27",
+            "accion": "model_inference",
+            "latencia_ms": 114.23,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:28:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.221",
+            "accion": "connection_timeout",
+            "latencia_ms": 236.09
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:27:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.231",
+            "accion": "file_upload",
+            "latencia_ms": 145.79
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:26:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.53",
+            "accion": "model_inference",
+            "latencia_ms": 124.33
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:25:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.39",
+            "accion": "connection_timeout",
+            "latencia_ms": 151.39
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:24:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.65",
+            "accion": "file_upload",
+            "latencia_ms": 124.1
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:23:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.145",
+            "accion": "file_upload",
+            "latencia_ms": 162.05
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:22:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.233",
+            "accion": "login_success",
+            "latencia_ms": 146.21
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:21:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.158",
+            "accion": "login_success",
+            "latencia_ms": 193.78
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:20:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.181",
+            "accion": "connection_timeout",
+            "latencia_ms": 130.57
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:19:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.13",
+            "accion": "file_upload",
+            "latencia_ms": 105.76
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:18:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.21",
+            "accion": "query_exec",
+            "latencia_ms": 132.55
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:17:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.147",
+            "accion": "login_success",
+            "latencia_ms": 132.25
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:16:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.53",
+            "accion": "connection_timeout",
+            "latencia_ms": 146.12
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:15:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.19",
+            "accion": "file_upload",
+            "latencia_ms": 181.73
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:14:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.57",
+            "accion": "file_upload",
+            "latencia_ms": 179.0
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:13:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.25",
+            "accion": "query_exec",
+            "latencia_ms": 209.98
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:12:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.214",
+            "accion": "connection_timeout",
+            "latencia_ms": 109.43
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:11:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.31",
+            "accion": "file_upload",
+            "latencia_ms": 169.44
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:10:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.81",
+            "accion": "login_success",
+            "latencia_ms": 186.37
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:09:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.183",
+            "accion": "query_exec",
+            "latencia_ms": 116.29
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:08:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.23",
+            "accion": "connection_timeout",
+            "latencia_ms": 139.62
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:07:04",
+        "nivel": "ERROR",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.32",
+            "accion": "query_exec",
+            "latencia_ms": 62.5,
+            "codigo_error": 500
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:06:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.74",
+            "accion": "login_success",
+            "latencia_ms": 195.34
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:05:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.10",
+            "accion": "connection_timeout",
+            "latencia_ms": 139.23
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:04:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.228",
+            "accion": "query_exec",
+            "latencia_ms": 190.33
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:03:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.200",
+            "accion": "model_inference",
+            "latencia_ms": 160.3
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:02:04",
+        "nivel": "INFO",
+        "servicio": "Database",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.54",
+            "accion": "login_success",
+            "latencia_ms": 140.74
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:01:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.52",
+            "accion": "login_success",
+            "latencia_ms": 70.36
+        }
+    },
+    {
+        "timestamp": "2026-04-22 08:00:04",
+        "nivel": "WARNING",
+        "servicio": "IA_Agent",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.148",
+            "accion": "login_success",
+            "latencia_ms": 79.25
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:59:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.160",
+            "accion": "model_inference",
+            "latencia_ms": 20.34
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:58:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.114",
+            "accion": "model_inference",
+            "latencia_ms": 121.87
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:57:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.14",
+            "accion": "file_upload",
+            "latencia_ms": 263.91
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:56:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.178",
+            "accion": "query_exec",
+            "latencia_ms": 85.6
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:55:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.156",
+            "accion": "file_upload",
+            "latencia_ms": 18.43
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:54:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "agustina_ds",
+        "detalles": {
+            "ip": "192.168.1.110",
+            "accion": "query_exec",
+            "latencia_ms": 198.13
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:53:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.244",
+            "accion": "model_inference",
+            "latencia_ms": 268.19
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:52:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.53",
+            "accion": "model_inference",
+            "latencia_ms": 164.9
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:51:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.152",
+            "accion": "file_upload",
+            "latencia_ms": 164.44
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:50:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.79",
+            "accion": "connection_timeout",
+            "latencia_ms": 134.51
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:49:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.22",
+            "accion": "file_upload",
+            "latencia_ms": 60.29
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:48:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "felipe_perez",
+        "detalles": {
+            "ip": "192.168.1.30",
+            "accion": "query_exec",
+            "latencia_ms": 77.46
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:47:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.191",
+            "accion": "file_upload",
+            "latencia_ms": 134.16
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:46:04",
+        "nivel": "WARNING",
+        "servicio": "SecurityAPI",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.4",
+            "accion": "login_success",
+            "latencia_ms": 124.58
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:45:04",
+        "nivel": "WARNING",
+        "servicio": "Database",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.205",
+            "accion": "query_exec",
+            "latencia_ms": 144.24
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:44:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.59",
+            "accion": "query_exec",
+            "latencia_ms": 191.47
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:43:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.215",
+            "accion": "connection_timeout",
+            "latencia_ms": 120.91
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:42:04",
+        "nivel": "INFO",
+        "servicio": "SecurityAPI",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.8",
+            "accion": "model_inference",
+            "latencia_ms": 192.49
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:41:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.210",
+            "accion": "query_exec",
+            "latencia_ms": 121.24
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:40:04",
+        "nivel": "INFO",
+        "servicio": "Gateway",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.12",
+            "accion": "model_inference",
+            "latencia_ms": 201.91
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:39:04",
+        "nivel": "WARNING",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.119",
+            "accion": "file_upload",
+            "latencia_ms": 154.32
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:38:04",
+        "nivel": "INFO",
+        "servicio": "IA_Agent",
+        "usuario": "pablo_dev",
+        "detalles": {
+            "ip": "192.168.1.159",
+            "accion": "login_success",
+            "latencia_ms": 128.21
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:37:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.206",
+            "accion": "connection_timeout",
+            "latencia_ms": 153.46
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:36:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "hernan_acosta",
+        "detalles": {
+            "ip": "192.168.1.34",
+            "accion": "model_inference",
+            "latencia_ms": 135.32
+        }
+    },
+    {
+        "timestamp": "2026-04-22 07:35:04",
+        "nivel": "INFO",
+        "servicio": "AuthService",
+        "usuario": "gabriel_acosta",
+        "detalles": {
+            "ip": "192.168.1.82",
+            "accion": "query_exec",
+            "latencia_ms": 155.66
+        }
+    }
+]
